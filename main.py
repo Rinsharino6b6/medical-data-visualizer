@@ -1,10 +1,9 @@
-# This entrypoint file to be used in development. Start by reading README.md
-import medical_data_visualizer
-from unittest import main
+from medical_data_visualizer import draw_cat_plot, draw_heat_map
 
-# Test your function by calling it here
-medical_data_visualizer.draw_cat_plot()
-medical_data_visualizer.draw_heat_map()
+# Test categorical plot
+cat_fig = draw_cat_plot()
+cat_fig.show()
 
-# Run unit tests automatically
-main(module='test_module', exit=False)
+# Test heat map
+heat_fig = draw_heat_map()
+heat_fig.show()
